@@ -1,4 +1,4 @@
 # QRAAGly
-<h2>Ratios of Essential Amino Acids by Gly content are analyzed in their free form, proteomes and foods</h2>
+<h2>Ratios of Essential Amino Acids by Gly content are analyzed in their free form, proteomes, foods and environmental imprintings</h2>
 
-This site includes the data and script associated with the publication entitled "A Meta-Analysis Reveals Whole-Proteome Composition Mirrors Human Essential Amino Acid Requirements".
+This site includes the data and script associated with the publication entitled "Proteome-centric normalization of amino acid profiles links human nutritional requirements to evolutionary constraints and sustainable diets".
