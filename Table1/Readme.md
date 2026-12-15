@@ -1,0 +1,1 @@
+This directory contains the supplemental data complementing Table 1 in the paper entitled "Proteome-centric normalization of amino acid profiles links human nutritional requirements to evolutionary constraints and sustainable diets".
