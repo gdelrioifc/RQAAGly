@@ -1,1 +1,1 @@
-This directory contains the data file, script and image used to plot Figure S1 in the paper entitled "A Meta-Analysis Reveals Whole-Proteome Composition Mirrors Human Essential Amino Acid Requirements".
+This directory contains the data file, script and image used to plot Figure S1 in the paper entitled "Proteome-centric normalization of amino acid profiles links human nutritional requirements to evolutionary constraints and sustainable diets".
